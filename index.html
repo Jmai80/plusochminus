@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plus och minus</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>PLUS OCH MINUS</h1>
+    </header>
+
+    <main>
+      <!-- Startskärm -->
+      <div id="start-screen">
+        <p>15 frågor · 20 sekunder per fråga · Upp till 3 poäng per rätt svar</p>
+        <p>Träna på addition och subtraktion med heltal!</p>
+        <button id="start-btn">Starta spelet</button>
+      </div>
+
+      <!-- Spelskärm -->
+      <div id="game-screen" class="hidden">
+        <div id="progress">Fråga <span id="question-number">1</span> av 15</div>
+        <div id="timer-container">
+          <div id="timer-bar"></div>
+        </div>
+        <div id="timer-text">20</div>
+
+        <!-- Frågetext -->
+        <div id="question"></div>
+
+        <!-- Svarsalternativ -->
+        <div id="choices">
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+        </div>
+
+        <div id="feedback"></div>
+      </div>
+
+      <!-- Slutskärm -->
+      <div id="end-screen" class="hidden">
+        <h2>Bra jobbat!</h2>
+        <p id="final-score"></p>
+        <div id="highscore-form">
+          <p>Skriv in ditt namn för att spara ditt resultat!</p>
+          <input type="text" id="player-name" placeholder="Ditt namn" maxlength="20" autocomplete="off" />
+          <button id="save-btn">Spara</button>
+        </div>
+        <button id="restart-btn">Spela igen</button>
+      </div>
+
+      <!-- Highscore -->
+      <div id="highscore">
+        <h2>Topp 10</h2>
+        <ol id="highscore-list"></ol>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
